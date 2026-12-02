@@ -1,0 +1,15 @@
+# Min2Tray
+
+Minimiza qualquer janela do Windows para a bandeja. Um único `.exe` (~23 KB), portátil, sem instalação.
+
+**Download:** [Min2Tray.exe](../../raw/claude/serene-fermat-axzwi4/Min2Tray.exe)
+
+| Ação | Como |
+|---|---|
+| Enviar janela ativa para a bandeja | `Ctrl+Alt+Z` |
+| Enviar última janela ativa (1 clique) | clique esquerdo no ícone do Min2Tray |
+| Restaurar uma janela | clique no ícone dela na bandeja |
+| Restaurar todas | `Ctrl+Alt+X` |
+| Iniciar com o Windows / Sair | botão direito no ícone do Min2Tray |
+
+Ao sair, todas as janelas escondidas são restauradas.
