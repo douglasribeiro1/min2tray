@@ -5,6 +5,6 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - run: gcc -Os -s -Wall -mwindows -municode min2tray.c -o Min2Tray.exe -lshell32 -luser32 -ladvapi32
+      - run: gcc -Os -s -Wall -mwindows -municode min2tray.c -o Min2Tray.exe -lshell32 -luser32 -ladvapi32 -lcomctl32 -lgdi32
       - uses: actions/upload-artifact@v4
         with: { name: Min2Tray, path: Min2Tray.exe }
