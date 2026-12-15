@@ -379,7 +379,8 @@ int WINAPI wWinMain(HINSTANCE hi, HINSTANCE hp, LPWSTR cmd, int show) {
         return 0;
     }
     WM_TASKBARCREATED = RegisterWindowMessageW(L"TaskbarCreated");
-    g_appIcon = LoadIconW(hi, MAKEINTRESOURCEW(1));
+    g_appIcon = (HICON)LoadImageW(hi, MAKEINTRESOURCEW(1), IMAGE_ICON,
+                                  GetSystemMetrics(SM_CXSMICON), GetSystemMetrics(SM_CYSMICON), 0);
     if (!g_appIcon) g_appIcon = LoadIconW(NULL, IDI_APPLICATION);
 
     WNDCLASSW wc = {0};
