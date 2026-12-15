@@ -2,7 +2,7 @@
 
 Minimiza qualquer janela do Windows para a bandeja. Um único `.exe` (~23 KB), portátil, sem instalação.
 
-**Download:** [Min2Tray.exe](../../raw/claude/serene-fermat-axzwi4/Min2Tray.exe)
+**Download:** [Min2Tray.exe](../../releases/latest/download/Min2Tray.exe) (sempre a última versão, em [Releases](../../releases))
 
 | Ação | Como |
 |---|---|

@@ -1,5 +1,7 @@
 name: build
 on: [push, workflow_dispatch]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: windows-latest
@@ -9,3 +11,12 @@ jobs:
       - run: gcc -Os -s -Wall -mwindows -municode min2tray.c min2tray.res -o Min2Tray.exe -lshell32 -luser32 -ladvapi32 -lcomctl32 -lgdi32
       - uses: actions/upload-artifact@v4
         with: { name: Min2Tray, path: Min2Tray.exe }
+      - name: Publicar release
+        if: github.ref_name == github.event.repository.default_branch
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.${{ github.run_number }}" Min2Tray.exe \
+            --target "${{ github.sha }}" --title "Min2Tray v1.${{ github.run_number }}" \
+            --notes "Build automatico de ${{ github.sha }}." --latest
